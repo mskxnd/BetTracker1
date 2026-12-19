@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Лига и время -->
+        <TextView
+            android:id="@+id/tvLeague"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Английская Премьер-Лига"
+            android:textColor="#757575"
+            android:textSize="11sp"/>
+
+        <TextView
+            android:id="@+id/tvTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Сегодня 20:00"
+            android:textColor="#FF6F00"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:layout_marginTop="2dp"/>
+
+        <!-- Команды -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvTeam1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Команда 1"
+                    android:textColor="#212121"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/tvTeam2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Команда 2"
+                    android:textColor="#212121"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="4dp"/>
+
+            </LinearLayout>
+
+            <!-- Кнопки коэффициентов -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Button
+                    android:id="@+id/btnOdds1"
+                    android:layout_width="80dp"
+                    android:layout_height="32dp"
+                    android:text="П1: 1.85"
+                    android:textSize="11sp"
+                    android:backgroundTint="#2E7D32"
+                    android:textColor="#FFFFFF"/>
+
+                <Button
+                    android:id="@+id/btnOddsX"
+                    android:layout_width="80dp"
+                    android:layout_height="32dp"
+                    android:text="Х: 3.40"
+                    android:textSize="11sp"
+                    android:backgroundTint="#4527A0"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginTop="2dp"/>
+
+                <Button
+                    android:id="@+id/btnOdds2"
+                    android:layout_width="80dp"
+                    android:layout_height="32dp"
+                    android:text="П2: 2.10"
+                    android:textSize="11sp"
+                    android:backgroundTint="#B71C1C"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginTop="2dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

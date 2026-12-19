@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_green">#1B5E20</color>
+    <color name="primary_green_light">#2E7D32</color>
+    <color name="accent_orange">#FF6F00</color>
+    <color name="gold">#FFD54F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#212121</color>
+    <color name="gray">#757575</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="win_green">#4CAF50</color>
+    <color name="loss_red">#F44336</color>
+    <color name="pending_yellow">#FFC107</color>
+    <color name="purple">#4527A0</color>
+    <color name="dark_red">#B71C1C</color>
+    <color name="blue">#1565C0</color>
+    <color name="teal">#00838F</color>
+</resources>
